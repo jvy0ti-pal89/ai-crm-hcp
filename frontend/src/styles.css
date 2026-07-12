@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; }
+.panel { border: 1px solid #ddd; padding: 12px; margin-bottom: 18px; border-radius: 6px; }
+label { display: block; margin-top: 8px; font-weight: 600; }
+input, textarea { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+button { margin-top: 10px; padding: 8px 12px; }
+.ai-result { background: #f9f9f9; padding: 12px; margin-top: 8px; border-radius: 6px; border: 1px solid #e6e6e6 }
+.status { margin-top: 12px; color: #333; }
+.extract-row { margin-top: 6px; }
+.extract-row strong { width: 120px; display: inline-block; }
+.extract-summary { margin-top: 6px; background: #fff; padding: 8px; border-radius: 4px; border: 1px solid #eee }
